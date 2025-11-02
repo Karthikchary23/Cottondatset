@@ -1,0 +1,9 @@
+# dataset paths
+train: /content/cotton/cotton/dataset1/train
+val: /content/cotton/cotton/dataset1/val
+
+# number of classes
+nc: 2
+
+# class names
+names: ["cotton", "weed"]
